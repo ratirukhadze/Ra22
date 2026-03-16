@@ -1,0 +1,1749 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Felipa&display=swap" rel="stylesheet">
+    <title>RatGames</title>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <div logo1>
+            <img class="MainLogo" src="/RatGames/Gemini_Generated_Image_hiffmqhiffmqhiff.png" alt="">
+        </div>
+        </div>
+        <div class="buttons">
+            <a class="BAV" href="BookAVacation.html">Home</a>
+            <a class="HTL" href="">2026</a>
+            <a class="HTLB" href="">Order Game</a>
+            <a class="BCK" href="homepage.html">Back To Site</a>
+            
+        </div>
+        <p class="welcome">Welcome to RatGames! <br>This Website Is Made Completly By RatGames Developer, <br>  Im Rati 13 Years Old,<br>And I am Georgian 🇬🇪</p>
+    </header>
+    
+    <div class="container">
+       <div class="filter-buttons">
+<button onclick="filterGames('all')">All</button>
+<button onclick="filterGames('horror')">Horror</button>
+<button onclick="filterGames('survival')">Survival</button>
+<button onclick="filterGames('racing')">Racing</button>
+<button onclick="filterGames('open')">Open World</button>
+<button onclick="filterGames('puzzle')">Puzzle</button>
+</div>
+        <div class="vehicles-grid">
+            
+            <div class="vehicle-card">
+                <img src="https://sc.filehippo.net/images/t_app-icon-l/p/110cf428-15c8-4439-9e93-2051d37f2c32/2135668638/sons-of-the-forest-logo" alt="Mercedes C-Class" class="vehicle-image">
+                <div class="vehicle-info" data-style="horror survival">
+                    <h3>Sons Of The Forest</h3>
+                    <p>Survive the unknown in a visceral co-op horror experience. Stranded on a mysterious island, uncover dark secrets while battling terrifying creatures and mastering survival mechanics in this intense first-person adventure.</p>
+                    <div class="specs">
+                        <div class="spec">
+                            <span class="spec-label">Price</span>
+                            <span class="spec-value">Free</span>
+                        </div>
+                        <div class="spec">
+                            <span class="spec-label">Year</span>
+                            <span class="spec-value">2026</span>
+                        </div>
+                        <div class="spec">
+                            <span class="spec-label">Style</span>
+                            <span class="spec-value">Co-op Horror</span>
+                        </div>
+                    </div>
+                    <a href="learnmoresonsoftheforest.html" class="btn">Learn More</a>
+                </div>
+            </div>
+
+            
+            <div class="vehicle-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQn7oWSzMhvGgdiNux7SmBMI9ywWT0aEmaloePnygw-4_SMYIw4MMHRv_uqR2Daapp-EkB_Ag&s=10" class="vehicle-image">
+                <div class="vehicle-info" data-style="racing openworld">
+                    <h3>BeamNG.Drive</h3>
+                    <p>Experience realistic vehicle simulation with a focus on physics and destruction. Build, customize, and test your dream cars in a vast open world Racing.</p>
+                    <div class="specs">
+                        <div class="spec">
+                            <span class="spec-label">Price</span>
+                            <span class="spec-value">FREE</span>
+                        </div>
+                        <div class="spec">
+                            <span class="spec-label">Year</span>
+                            <span class="spec-value">2023</span>
+                        </div>
+                        <div class="spec">
+                            <span class="spec-label">Duration</span>
+                            <span class="spec-value">Unlimited</span>
+                        </div>
+                    </div>
+                    <a href="learnmorebeamngdrive.html" class="btn">Learn More</a>
+                </div>
+            </div>
+
+            
+            <div class="vehicle-card">
+                <img src="https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/2x1_NSwitchDS_PlanetOfLana_image1600w.jpg" alt="Mercedes S-Class" class="vehicle-image">
+                <div class="vehicle-info" data-style="puzzle platformer adventure story">
+                    <h3>Planet Of Lana II</h3>
+                    <p>Planet of Lana II: Children of the Leaf (2026) is a 2.5D cinematic puzzle-platformer that continues the journey of Lana and her companion Mui</p>
+                    <div class="specs">
+                        <div class="spec">
+                            <span class="spec-label">Price</span>
+                            <span class="spec-value">FREE</span>
+                        </div>
+                        <div class="spec">
+                            <span class="spec-label">Year</span>
+                            <span class="spec-value">2026</span>
+                        </div>
+                        <div class="spec">
+                            <span class="spec-label">Aesthetics</span>
+                            <span class="spec-value">17 <br>UNESCO Sites</span>
+                        </div>
+                    </div>
+                    <a href="learnmoreplanetoflanaII.html" class="btn">Learn More</a>
+                </div>
+            </div>
+            <div class="search-container">
+    
+        
+    </form>
+    <script>
+document.getElementById('bookingForm').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    
+    const bookingData = {
+        destination: document.getElementById('destination').value,
+        checkInDate: document.getElementById('checkInDate').value,
+        travelers: document.getElementById('travelers').value
+    };
+    
+    console.log('Booking:', bookingData);
+    alert('Booking saved! (Backend needed)');
+});
+function searchGames(event){
+    event.preventDefault();
+
+    const input = document.getElementById("gameSearch").value.toLowerCase();
+    const games = document.querySelectorAll(".vehicle-card");
+
+    games.forEach(game => {
+        const title = game.querySelector("h3").textContent.toLowerCase();
+
+        if(title.includes(input)){
+            game.style.display = "block";
+        } else {
+            game.style.display = "none";
+        }
+    });
+}
+function filterGames(style){
+
+const games = document.querySelectorAll(".vehicle-card");
+
+games.forEach(game => {
+
+const text = game.textContent.toLowerCase();
+
+if(style === "all"){
+game.style.display = "";
+}
+
+else if(text.includes(style)){
+game.style.display = "";
+}
+
+else{
+game.style.display = "none";
+}
+
+});
+
+}
+</script>
+</div>
+            
+            <div class="vehicle-card">
+                <img src="https://upload.wikimedia.org/wikipedia/en/f/fb/Palworld_Steam_artwork.jpg" alt="Mercedes AMG GT" class="vehicle-image">
+                <div class="vehicle-info" data-style="survival openworld">
+                    <h3>Palworld</h3>
+                    <p>Palworld is an open-world survival game that took the world by storm by mixing "monster catching" with high-stakes action. Often described as "Pokémon with guns," the game places you in a massive world filled with mysterious creatures called Pals.</p>
+                    <div class="specs">
+                        <div class="spec">
+                            <span class="spec-label">Price</span>
+                            <span class="spec-value">FREE</span>
+                        </div>
+                        <div class="spec">
+                            <span class="spec-label">Year</span>
+                            <span class="spec-value">2023</span>
+                        </div>
+                        <div class="spec">
+                            <span class="spec-label">Respawn Time</span>
+                            <span class="spec-value">3.5s</span>
+                        </div>
+                    </div>
+                    <a href="learnmorepalword.html" class="btn">Learn More</a>
+                </div>
+            </div>
+
+            
+            <div class="vehicle-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/en/a/a5/Grand_Theft_Auto_V.png" alt="Mercedes GLE SUV" class="vehicle-image">
+                <div class="vehicle-info" data-style="openworld">
+                    <h3>Grand Theft Auto V</h3>
+                    <p>Experience the iconic open-world adventure in the fictional state of San Andreas, complete with a rich storyline and diverse gameplay elements.</p>
+                    <div class="specs">
+                        <div class="spec">
+                            <span class="spec-label">Price</span>
+                            <span class="spec-value">FREE</span>
+                        </div>
+                        <div class="spec">
+                            <span class="spec-label">Year</span>
+                            <span class="spec-value">2013</span>
+                        </div>
+                        <div class="spec">
+                            <span class="spec-label">Car</span>
+                            <span class="spec-value">Multiple</span>
+                        </div>
+                    </div>
+                    <a href="learnmoregta5.html" class="btn">Learn More</a>
+                </div>
+            </div>
+
+            
+            <div class="vehicle-card">
+                <img src="https://upload.wikimedia.org/wikipedia/en/c/c4/GTASABOX.jpg" alt="Mercedes G-Class" class="vehicle-image">
+                <div class="vehicle-info" data-style="openworld">
+                    <h3>Grand Theft Auto San Andreas</h3>
+                    <p>Experience the iconic open-world adventure in the fictional state of San Andreas, complete with a rich storyline and diverse gameplay elements.</p>
+                    <div class="specs">
+                        <div class="spec">
+                            <span class="spec-label">Price</span>
+                            <span class="spec-value">FREE</span>
+                        </div>
+                        <div class="spec">
+                            <span class="spec-label">Year</span>
+                            <span class="spec-value">2004</span>
+                        </div>
+                        <div class="spec">
+                            <span class="spec-label">Characters</span>
+                            <span class="spec-value">Multiple</span>
+                        </div>
+                    </div>
+                    <a href="learnmoregtasanandreas.html" class="btn">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="vehicles-grid" data-style="horror">
+            
+            <div class="vehicle-card">
+                <img src="https://cdn1.epicgames.com/spt-assets/b2e589fac93746fc8d20b4177f5b3a60/resident-evil-requiem-g8jiq.jpg" alt="Mercedes C-Class" class="vehicle-image">
+                <div class="vehicle-info">
+                    <h3>Resident Evil 9 Requiem</h3>
+                    <p>Continue the terrifying saga of Resident Evil with intense first-person combat and survival mechanics in this highly anticipated sequel.</p>
+                    <div class="specs">
+                        <div class="spec">
+                            <span class="spec-label">Price</span>
+                            <span class="spec-value">Free</span>
+                        </div>
+                        <div class="spec">
+                            <span class="spec-label">Year</span>
+                            <span class="spec-value">2026</span>
+                        </div>
+                        <div class="spec">
+                            <span class="spec-label">Style</span>
+                            <span class="spec-value">Horror</span>
+                        </div>
+                    </div>
+                    <a href="learnmoreresidentevil9.html" class="btn">Learn More</a>
+                </div>
+            </div>
+
+            
+            <div class="vehicle-card">
+                <img src="https://store-images.s-microsoft.com/image/apps.28758.13734397844529069.202e3fc9-37d6-4853-a58b-fabe504b71e8.4335e940-f927-4be4-af08-8e689a17bd7a" class="vehicle-image">
+                <div class="vehicle-info" data-style="racing openworld">
+                    <h3>Forza Horizon 5</h3>
+                    <p>Experience the ultimate racing adventure in the vibrant world of Forza Horizon 5, with stunning visuals and endless gameplay options.</p>
+                    <div class="specs">
+                        <div class="spec">
+                            <span class="spec-label">Price</span>
+                            <span class="spec-value">FREE</span>
+                        </div>
+                        <div class="spec">
+                            <span class="spec-label">Year</span>
+                            <span class="spec-value">2023</span>
+                        </div>
+                        <div class="spec">
+                            <span class="spec-label">Duration</span>
+                            <span class="spec-value">Unlimited</span>
+                        </div>
+                    </div>
+                    <a href="learnmoreforzahorizon5.html" class="btn">Learn More</a>
+                </div>
+            </div>
+
+            <div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/5/52/Assassin%27s_Creed.jpg" alt="Assassin's Creed" class="vehicle-image">
+    <div class="vehicle-info" data-style="stealth action">
+        <h3>Assassin's Creed</h3>
+        <p>Relive the Third Crusade as Altaïr. Master the art of stealth and parkour in the Holy Land to dismantle a conspiracy that spans centuries.</p>
+        <div class="specs">
+            <div class="spec">
+                <span class="spec-label">Price</span>
+                <span class="spec-value">FREE</span>
+            </div>
+            <div class="spec">
+                <span class="spec-label">Year</span>
+                <span class="spec-value">2007</span>
+            </div>
+            <div class="spec">
+                <span class="spec-label">Style</span>
+                <span class="spec-value">Action-Stealth</span>
+            </div>
+        </div>
+        <a href="learnmore-ac1.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/7/77/Assassins_Creed_2_Box_Art.JPG" alt="Assassin's Creed II" class="vehicle-image">
+    <div class="vehicle-info" data-style="stealth action">
+        <h3>Assassin's Creed II</h3>
+        <p>Continue the story of Ezio Auditore as he navigates the political intrigue of Renaissance Italy. Master new combat techniques and explore a vast open world.</p>
+        <div class="specs">
+            <div class="spec">
+                <span class="spec-label">Price</span>
+                <span class="spec-value">FREE</span>
+            </div>
+            <div class="spec">
+                <span class="spec-label">Year</span>
+                <span class="spec-value">2009</span>
+            </div>
+            <div class="spec">
+                <span class="spec-label">Style</span>
+                <span class="spec-value">Open World</span>
+            </div>
+        </div>
+        <a href="learnmore-ac2.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/2/28/Assassin%27s_Creed_IV_-_Black_Flag_cover.jpg" alt="Assassin's Creed IV" class="vehicle-image">
+    <div class="vehicle-info" data-style="naval exploration">
+        <h3>Assassin's Creed: Black Flag</h3>
+        <p>Take to the high seas as Edward Kenway. Become a pirate-assassin in the Caribbean, captaining the Jackdaw through naval battles and hidden islands.</p>
+        <div class="specs">
+            <div class="spec">
+                <span class="spec-label">Price</span>
+                <span class="spec-value">FREE</span>
+            </div>
+            <div class="spec">
+                <span class="spec-label">Year</span>
+                <span class="spec-value">2013</span>
+            </div>
+            <div class="spec">
+                <span class="spec-label">Style</span>
+                <span class="spec-value">Naval/Action</span>
+            </div>
+        </div>
+        <a href="learnmore-acbf.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://example.com/acv-logo.png" alt="Assassin's Creed Valhalla" class="vehicle-image">
+    <div class="vehicle-info" data-style="rpg">
+        <h3>AC: Valhalla</h3>
+        <p>Lead epic Viking raids as Eivor. Set in England's Dark Ages, build your settlement, conquer kingdoms, and earn your place in Valhalla.</p>
+        <div class="specs">
+            <div class="spec">
+                <span class="spec-label">Price</span>
+                <span class="spec-value">$59.99</span>
+            </div>
+            <div class="spec">
+                <span class="spec-label">Year</span>
+                <span class="spec-value">2020</span>
+            </div>
+            <div class="spec">
+                <span class="spec-label">Style</span>
+                <span class="spec-value">Open World RPG</span>
+            </div>
+        </div>
+        <a href="learnmore-acv.html" class="btn">Learn More</a>
+    </div>
+</div>
+            
+     <div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/4/44/Red_Dead_Redemption_2_cover_art.png" alt="RDR2" class="vehicle-image">
+    <div class="vehicle-info" data-style="western">
+        <h3>Red Dead Redemption 2</h3>
+        <p>An epic tale of life in America’s unforgiving heartland. The era of the outlaw is coming to an end.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2018</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">Open World</span></div>
+        </div>
+        <a href="learnmore-rdr2.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/9/9f/Cyberpunk_2077_retconned_cover_art.jpg" alt="Cyberpunk" class="vehicle-image">
+    <div class="vehicle-info" data-style="sci-fi">
+        <h3>Cyberpunk 2077</h3>
+        <p>Become a mercenary outlaw in the neon-drenched Night City. Customize your cyberware and skills.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2020</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">RPG/FPS</span></div>
+        </div>
+        <a href="learnmore-cp2077.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/b/b9/Elden_Ring_Box_art.jpg" alt="Elden Ring" class="vehicle-image">
+    <div class="vehicle-info" data-style="fantasy">
+        <h3>Elden Ring</h3>
+        <p>Rise, Tarnished, and be guided by grace to brandish the power of the Elden Ring in the Lands Between.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2022</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">Soulslike</span></div>
+        </div>
+        <a href="learnmore-elden.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/f/f7/MSM_Remastered_cover.jpg" alt="Spider-Man" class="vehicle-image">
+    <div class="vehicle-info" data-style="superhero">
+        <h3>Spider-Man Remastered</h3>
+        <p>Swing through New York as Peter Parker and fight iconic villains in high-octane action.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2022</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">Action</span></div>
+        </div>
+        <a href="learnmore-spiderman.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/a/a7/God_of_War_4_cover.jpg" alt="God of War" class="vehicle-image">
+    <div class="vehicle-info" data-style="action">
+        <h3>God of War</h3>
+        <p>Kratos is back, now in the world of Norse mythology. A father and son journey of survival.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2018</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">Adventure</span></div>
+        </div>
+        <a href="learnmore-gow.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/0/07/Need_for_Speed_Unbound_cover_art.jpg" alt="NFS Unbound" class="vehicle-image">
+    <div class="vehicle-info" data-style="racing">
+        <h3>NFS: Unbound</h3>
+        <p>Race against time, outsmart the cops, and take on weekly qualifiers to reach The Grand.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2022</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">Street Racing</span></div>
+        </div>
+        <a href="learnmore-nfsunbound.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/2/2c/Resident_Evil_Village.png" alt="RE Village" class="vehicle-image">
+    <div class="vehicle-info" data-style="horror">
+        <h3>Resident Evil Village</h3>
+        <p>Experience survival horror like never before in the eighth major installment in the series.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2021</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">Horror</span></div>
+        </div>
+        <a href="learnmore-revillage.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/e/e0/Call_of_Duty_Modern_Warfare_III_Key_Art.jpg" alt="COD MW3" class="vehicle-image">
+    <div class="vehicle-info" data-style="fps">
+        <h3>COD: Modern Warfare III</h3>
+        <p>In the direct sequel to the record-breaking Modern Warfare II, Captain Price and Task Force 141 face the ultimate threat.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2023</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">Military FPS</span></div>
+        </div>
+        <a href="learnmore-mw3.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/5/51/Minecraft_cover.png" alt="Minecraft" class="vehicle-image">
+    <div class="vehicle-info" data-style="sandbox">
+        <h3>Minecraft</h3>
+        <p>Explore infinite worlds and build everything from the simplest of homes to the grandest of castles.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2011</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">Survival</span></div>
+        </div>
+        <a href="learnmore-minecraft.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/b/be/The_Last_of_Us_Part_I_cover.jpg" alt="TLOU" class="vehicle-image">
+    <div class="vehicle-info" data-style="action">
+        <h3>The Last of Us Part I</h3>
+        <p>In a ravaged civilization, where infected and hardened survivors run wild, Joel is hired to smuggle Ellie.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2022</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">Story Driven</span></div>
+        </div>
+        <a href="learnmore-tlou.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/a/a6/FIFA_23_Cover.jpg" alt="FIFA 23" class="vehicle-image">
+    <div class="vehicle-info" data-style="sports">
+        <h3>FIFA 23</h3>
+        <p>Experience the biggest tournaments in football with the men's and women's FIFA World Cup.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2022</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">Football</span></div>
+        </div>
+        <a href="learnmore-fifa23.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/b/b3/Assassin%27s_Creed_Mirage_cover.jpeg" alt="AC Mirage" class="vehicle-image">
+    <div class="vehicle-info" data-style="stealth">
+        <h3>Assassin's Creed Mirage</h3>
+        <p>Return to the roots of the series as Basim, a cunning street thief seeking answers and justice in Baghdad.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2023</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">Parkour</span></div>
+        </div>
+        <a href="learnmore-mirage.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/7/7c/Hogwarts-Legacy-cover.jpg" alt="Hogwarts" class="vehicle-image">
+    <div class="vehicle-info" data-style="rpg">
+        <h3>Hogwarts Legacy</h3>
+        <p>Experience Hogwarts in the 1800s. Your character is a student who holds the key to an ancient secret.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2023</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">Magic/Open World</span></div>
+        </div>
+        <a href="learnmore-hogwarts.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/f/f0/Mortal_Kombat_1_cover_art.png" alt="MK1" class="vehicle-image">
+    <div class="vehicle-info" data-style="fighting">
+        <h3>Mortal Kombat 1</h3>
+        <p>Discover a reborn Mortal Kombat Universe created by the Fire God Liu Kang. New fighting system and fatalities.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2023</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">Fighting</span></div>
+        </div>
+        <a href="learnmore-mk1.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/b/b6/Ghost_of_Tsushima.jpg" alt="Ghost of Tsushima" class="vehicle-image">
+    <div class="vehicle-info" data-style="action">
+        <h3>Ghost of Tsushima</h3>
+        <p>In the late 13th century, the Mongol empire has laid waste to entire nations. Stand against the tide.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2020</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">Samurai</span></div>
+        </div>
+        <a href="learnmore-ghost.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/e/ed/Alan_Wake_2_box_art.jpg" alt="Alan Wake 2" class="vehicle-image">
+    <div class="vehicle-info" data-style="horror">
+        <h3>Alan Wake 2</h3>
+        <p>A string of ritualistic murders threatens Bright Falls, an idyllic small-town community in the Pacific Northwest.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2023</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">Survival Horror</span></div>
+        </div>
+        <a href="learnmore-aw2.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/1/12/Baldur%27s_Gate_3_cover_art.jpg" alt="BG3" class="vehicle-image">
+    <div class="vehicle-info" data-style="rpg">
+        <h3>Baldur's Gate 3</h3>
+        <p>Gather your party and return to the Forgotten Realms in a tale of fellowship and betrayal, sacrifice and survival.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2023</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">Turn-Based RPG</span></div>
+        </div>
+        <a href="learnmore-bg3.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/f/fb/Battlefield_1_cover_art.jpg" alt="BF1" class="vehicle-image">
+    <div class="vehicle-info" data-style="fps">
+        <h3>Battlefield 1</h3>
+        <p>Fight your way through epic battles ranging from tight urban combat in a besieged French city to the desert of Arabia.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2016</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">WWI Shooter</span></div>
+        </div>
+        <a href="learnmore-bf1.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/6/6d/Starfield_artwork.jpg" alt="Starfield" class="vehicle-image">
+    <div class="vehicle-info" data-style="sci-fi">
+        <h3>Starfield</h3>
+        <p>In this next-generation role-playing game set amongst the stars, create any character you want and explore.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2023</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">Space Exploration</span></div>
+        </div>
+        <a href="learnmore-starfield.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/d/dc/Watch_Dogs_Legion_cover_art.webp" alt="Watch Dogs" class="vehicle-image">
+    <div class="vehicle-info" data-style="stealth">
+        <h3>Watch Dogs: Legion</h3>
+        <p>Build a resistance from virtually anyone you see as you hack, infiltrate, and fight to take back a near-future London.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2020</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">Hacking</span></div>
+        </div>
+        <a href="learnmore-watchdogs.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/3/35/Far_Cry_6_cover_art.jpg" alt="Far Cry 6" class="vehicle-image">
+    <div class="vehicle-info" data-style="fps">
+        <h3>Far Cry 6</h3>
+        <p>Welcome to Yara, a tropical paradise frozen in time. As the dictator of Yara, Anton Castillo is intent on restoring his nation.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2021</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">Open World</span></div>
+        </div>
+        <a href="learnmore-farcry6.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/6/6d/Dying_Light_2_cover_art.jpg" alt="Dying Light 2" class="vehicle-image">
+    <div class="vehicle-info" data-style="horror">
+        <h3>Dying Light 2</h3>
+        <p>The virus won and civilization has fallen back to the Dark Ages. The City, one of the last human settlements, is torn by conflict.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2022</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">Zombies/Parkour</span></div>
+        </div>
+        <a href="learnmore-dyinglight2.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/d/d7/Horizon_Forbidden_West_cover_art.jpg" alt="Horizon" class="vehicle-image">
+    <div class="vehicle-info" data-style="rpg">
+        <h3>Horizon Forbidden West</h3>
+        <p>Join Aloy as she braves the Forbidden West – a majestic but dangerous frontier that conceals mysterious new threats.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2022</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">Action RPG</span></div>
+        </div>
+        <a href="learnmore-horizon.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/6/6e/Sekiro_art.jpg" alt="Sekiro" class="vehicle-image">
+    <div class="vehicle-info" data-style="action">
+        <h3>Sekiro: Shadows Die Twice</h3>
+        <p>Explore late 1500s Sengoku Japan, a brutal period of constant life and death conflict, as you come face to face with larger than life foes.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2019</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">Soulslike</span></div>
+        </div>
+        <a href="learnmore-sekiro.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/9/9d/Cover_Art_of_Doom_Eternal.png" alt="Doom Eternal" class="vehicle-image">
+    <div class="vehicle-info" data-style="fps">
+        <h3>Doom Eternal</h3>
+        <p>Hell’s armies have invaded Earth. Become the Slayer in an epic single-player campaign to conquer demons across dimensions.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2020</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">Fast Shooter</span></div>
+        </div>
+        <a href="learnmore-doom.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/8/8e/Metro_Exodus_cover_art.jpg" alt="Metro" class="vehicle-image">
+    <div class="vehicle-info" data-style="fps">
+        <h3>Metro Exodus</h3>
+        <p>Flee the shattered ruins of dead Moscow and embark on an epic, continent-spanning journey across post-apocalyptic Russia.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2019</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">Survival FPS</span></div>
+        </div>
+        <a href="learnmore-metro.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/0/0c/Witcher_3_cover_art.jpg" alt="Witcher 3" class="vehicle-image">
+    <div class="vehicle-info" data-style="rpg">
+        <h3>The Witcher 3</h3>
+        <p>You are Geralt of Rivia, mercenary monster slayer. Before you stands a war-torn, monster-infested continent you can explore at will.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2015</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">Fantasy RPG</span></div>
+        </div>
+        <a href="learnmore-witcher3.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/c/c5/Tekken_8_cover_art.jpg" alt="Tekken 8" class="vehicle-image">
+    <div class="vehicle-info" data-style="fighting">
+        <h3>Tekken 8</h3>
+        <p>The Fist Meets Fate! Carrying on the tragic saga of the Mishima bloodline and its world-shaking father-and-son grudge matches.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2024</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">Fighting</span></div>
+        </div>
+        <a href="learnmore-tekken8.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/6/60/Street_Fighter_6_cover_art.jpg" alt="SF6" class="vehicle-image">
+    <div class="vehicle-info" data-style="fighting">
+        <h3>Street Fighter 6</h3>
+        <p>The latest entry in Capcom’s iconic fighting game series. Experience the World Tour, Battle Hub, and Fighting Ground.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2023</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">Fighting</span></div>
+        </div>
+        <a href="learnmore-sf6.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/7/70/Fallout_4_cover_art.jpg" alt="Fallout 4" class="vehicle-image">
+    <div class="vehicle-info" data-style="rpg">
+        <h3>Fallout 4</h3>
+        <p>As the sole survivor of Vault 111, you enter a world destroyed by nuclear war. Every second is a fight for survival.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2015</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">Post-Apocalyptic</span></div>
+        </div>
+        <a href="learnmore-fallout4.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/a/a2/Crysis_Remastered_cover_art.jpg" alt="Crysis" class="vehicle-image">
+    <div class="vehicle-info" data-style="fps">
+        <h3>Crysis Remastered</h3>
+        <p>The classic first-person shooter from Crytek is back with the action-packed gameplay, sandbox world, and thrilling epic battles.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2020</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">Sci-Fi FPS</span></div>
+        </div>
+        <a href="learnmore-crysis.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/thumb/c/c9/Mafia_Definitive_Edition_art.jpg/220px-Mafia_Definitive_Edition_art.jpg" alt="Mafia" class="vehicle-image">
+    <div class="vehicle-info" data-style="action">
+        <h3>Mafia: DE</h3>
+        <p>Re-made from the ground up, rise through the ranks of the Mafia during the Prohibition era of organized crime.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2020</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">Crime Drama</span></div>
+        </div>
+        <a href="learnmore-mafia.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/e/e0/Days_Gone_capa.jpg" alt="Days Gone" class="vehicle-image">
+    <div class="vehicle-info" data-style="horror">
+        <h3>Days Gone</h3>
+        <p>Ride into a desperate dog-eat-dog post-pandemic world as a drifter and bounty hunter, Deacon St. John.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2019</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">Zombies</span></div>
+        </div>
+        <a href="learnmore-daysgone.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/f/f5/Battlefield_V_box_art.jpg" alt="BFV" class="vehicle-image">
+    <div class="vehicle-info" data-style="fps">
+        <h3>Battlefield V</h3>
+        <p>The series goes back to its roots in a never-before-seen portrayal of World War 2. Take on physical, all-out multiplayer.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2018</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">WWII Shooter</span></div>
+        </div>
+        <a href="learnmore-bfv.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/1/1e/Devil_May_Cry_5_box_art.jpg" alt="DMC 5" class="vehicle-image">
+    <div class="vehicle-info" data-style="action">
+        <h3>Devil May Cry 5</h3>
+        <p>The ultimate Devil Hunter is back in style, in the game action fans have been waiting for.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2019</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">Hack and Slash</span></div>
+        </div>
+        <a href="learnmore-dmc5.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/2/21/Just_Cause_4_box_art.jpg" alt="Just Cause 4" class="vehicle-image">
+    <div class="vehicle-info" data-style="action">
+        <h3>Just Cause 4</h3>
+        <p>Rogue agent Rico Rodriguez journeys to Solis, a huge South American home of conflict, tyranny and extreme weather conditions.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2018</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">Destruction</span></div>
+        </div>
+        <a href="learnmore-justcause4.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/1/14/Final_Fantasy_VII_Rebirth_cover_art.jpg" alt="FF7" class="vehicle-image">
+    <div class="vehicle-info" data-style="rpg">
+        <h3>FF VII Rebirth</h3>
+        <p>The journey into the unknown continues. After escaping from the dystopian city of Midgar, Cloud and his friends embark on a journey.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2024</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">JRPG</span></div>
+        </div>
+        <a href="learnmore-ff7.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/a/a2/Forza_Motorsport_2023_cover_art.jpg" alt="Forza Motorsport" class="vehicle-image">
+    <div class="vehicle-info" data-style="racing">
+        <h3>Forza Motorsport</h3>
+        <p>Outbuild the competition in the all-new career. Race your friends in judged multiplayer events.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2023</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">Track Racing</span></div>
+        </div>
+        <a href="learnmore-motorsport.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/2/21/NBA_2K24_cover_art.jpg" alt="NBA 2K24" class="vehicle-image">
+    <div class="vehicle-info" data-style="sports">
+        <h3>NBA 2K24</h3>
+        <p>Grab your squad and experience the past, present, and future of hoops culture in NBA 2K24.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2023</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">Basketball</span></div>
+        </div>
+        <a href="learnmore-nba2k24.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/a/ad/WWE_2K24_Standard_Edition_cover_art.jpg" alt="WWE 2K24" class="vehicle-image">
+    <div class="vehicle-info" data-style="sports">
+        <h3>WWE 2K24</h3>
+        <p>Celebrate 40 years of WrestleMania, featuring iconic Superstars past and present.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2024</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">Wrestling</span></div>
+        </div>
+        <a href="learnmore-wwe2k24.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/9/90/Senua%27s_Saga_Hellblade_II_cover_art.jpg" alt="Hellblade 2" class="vehicle-image">
+    <div class="vehicle-info" data-style="action">
+        <h3>Hellblade II</h3>
+        <p>The sequel to the award-winning Hellblade: Senua's Sacrifice, Senua returns in a brutal journey of survival.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2024</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">Cinematic</span></div>
+        </div>
+        <a href="learnmore-hellblade2.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/0/07/Rise_of_the_Ronin_cover_art.jpg" alt="Ronin" class="vehicle-image">
+    <div class="vehicle-info" data-style="action">
+        <h3>Rise of the Ronin</h3>
+        <p>Embark on an epic journey across war-torn 19th-century Japan in this open-world combat RPG.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2024</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">Combat RPG</span></div>
+        </div>
+        <a href="learnmore-ronin.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/2/2b/Dragon%27s_Dogma_2_cover_art.png" alt="Dragons Dogma" class="vehicle-image">
+    <div class="vehicle-info" data-style="rpg">
+        <h3>Dragon's Dogma 2</h3>
+        <p>A narrative-driven action-RPG that challenges players to choose their own experience.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2024</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">Fantasy RPG</span></div>
+        </div>
+        <a href="learnmore-dd2.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/9/93/Horizon_Zero_Dawn.jpg" alt="Horizon ZD" class="vehicle-image">
+    <div class="vehicle-info" data-style="rpg">
+        <h3>Horizon Zero Dawn</h3>
+        <p>Experience Aloy’s entire legendary quest to unravel the mysteries of a world ruled by deadly Machines.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2017</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">Action RPG</span></div>
+        </div>
+        <a href="learnmore-hzd.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/e/e0/The_Crew_Motorfest_cover_art.jpg" alt="The Crew" class="vehicle-image">
+    <div class="vehicle-info" data-style="racing">
+        <h3>The Crew Motorfest</h3>
+        <p>Welcome to Motorfest! Live the best experiences car culture has to offer in a beautiful open world.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2023</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">Driving Festival</span></div>
+        </div>
+        <a href="learnmore-thecrew.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/9/9d/Assassin%27s_Creed_Odyssey_Main_Art.jpg" alt="AC Odyssey" class="vehicle-image">
+    <div class="vehicle-info" data-style="rpg">
+        <h3>AC: Odyssey</h3>
+        <p>Write your own epic odyssey and become a legendary Spartan hero in Ancient Greece.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2018</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">Open World</span></div>
+        </div>
+        <a href="learnmore-odyssey.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/f/ff/Assassin%27s_Creed_Valhalla_cover.jpg" alt="AC Valhalla" class="vehicle-image">
+    <div class="vehicle-info" data-style="rpg">
+        <h3>AC: Valhalla</h3>
+        <p>Become Eivor, a Viking raider raised to be a fearless warrior, and lead your clan from Norway to England.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2020</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">Viking RPG</span></div>
+        </div>
+        <a href="learnmore-valhalla.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/b/b1/Watch_Dogs_2_cover_art.png" alt="Watch Dogs 2" class="vehicle-image">
+    <div class="vehicle-info" data-style="stealth">
+        <h3>Watch Dogs 2</h3>
+        <p>Play as Marcus Holloway, a brilliant young hacker living in the birthplace of the tech revolution.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2016</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">Hacking</span></div>
+        </div>
+        <a href="learnmore-watchdogs2.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/a/af/The_Division_2_art.jpg" alt="The Division 2" class="vehicle-image">
+    <div class="vehicle-info" data-style="fps">
+        <h3>The Division 2</h3>
+        <p>Lead a team of elite agents into a post-pandemic Washington, D.C., to restore order and prevent collapse.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2019</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">Looter Shooter</span></div>
+        </div>
+        <a href="learnmore-division2.html" class="btn">Learn More</a>
+    </div>
+</div>
+
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/4/43/Tom_Clancy%27s_Ghost_Recon_Breakpoint_box_art.jpg" alt="Breakpoint" class="vehicle-image">
+    <div class="vehicle-info" data-style="fps">
+        <h3>GR: Breakpoint</h3>
+        <p>Put yourself in the boots of a Ghost, an elite US Special Operations soldier stranded behind enemy lines.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2019</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">Tactical FPS</span></div>
+        </div>
+        <a href="learnmore-breakpoint.html" class="btn">Learn More</a>
+    </div>
+</div>      
+<div class="vehicle-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/4/43/Tom_Clancy%27s_Ghost_Recon_Breakpoint_box_art.jpg" alt="Breakpoint" class="vehicle-image">
+    <div class="vehicle-info" data-style="fps">
+        <h3>GR: Breakpoint</h3>
+        <p>Put yourself in the boots of a Ghost, an elite US Special Operations soldier stranded behind enemy lines.</p>
+        <div class="specs">
+            <div class="spec"><span class="spec-label">Price</span><span class="spec-value">FREE</span></div>
+            <div class="spec"><span class="spec-label">Year</span><span class="spec-value">2019</span></div>
+            <div class="spec"><span class="spec-label">Style</span><span class="spec-value">Tactical FPS</span></div>
+        </div>
+        <a href="learnmore-breakpoint.html" class="btn">Learn More</a>
+    </div>
+</div>  
+            <div class="search-container">
+    <div class="search-container">
+<form class="search-bar" onsubmit="searchGames(event)">
+    
+    <div class="input-group">
+        <label>Search Game</label>
+        <input type="text" id="gameSearch" placeholder="Type a game name...">
+    </div>
+
+    <button type="submit" class="search-btn">Search</button>
+
+</form>
+</div>
+
+
+   
+</div>
+            
+            
+
+    <footer>
+        <p>&copy; 2026 RatGames All rights reserved.</p>
+    </footer>
+</body>
+
+<style>
+     @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap');
+    
+    .search-container {
+    position: absolute;
+    top: 15px;          
+    right: 20px;       
+    width: auto;        
+    max-width: 800px;  
+    transform: none;
+}
+.filter-buttons{
+    text-align:center;
+    margin-bottom:30px;
+    margin-top: 20px;
+}
+
+.filter-buttons button{
+    padding:10px 20px;
+    margin:5px;
+    border:none;
+    background:#333;
+    color:white;
+    border-radius:20px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.filter-buttons button:hover{
+    background:#555;
+    transform:translateY(-2px);
+}
+.search-bar {
+    background: rgba(255, 255, 255, 0.95); 
+    padding: 20px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 0 15px;
+    border-right: 1px solid #ddd;
+}
+
+.input-group:last-of-type {
+    border-right: none;
+}
+.welcome{
+    font-family: 'Montserrat', sans-serif;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 15px;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    top: -175px;
+    left: 55px;
+}
+.input-group label {
+    font-size: 12px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+}
+
+.input-group input {
+    border: none;
+    outline: none;
+    font-size: 16px;
+    background: transparent;
+}
+
+.search-btn {
+    background-color: #ff7e5f; 
+    color: white;
+    position: relative;
+    right: 0px;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.search-btn:hover {
+    background-color: #e66d50;
+    transform: translateY(-3px);
+}
+    * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1a1a1a 0%, #333 100%);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .vehicles-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        .vehicle-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+
+        .vehicle-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+
+        .vehicle-image {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            background: linear-gradient(135deg, #e0e0e0 0%, #f5f5f5 100%);
+        }
+
+        .vehicle-info {
+            padding: 20px;
+        }
+
+        .vehicle-info h3 {
+            color: #1a1a1a;
+            margin-bottom: 10px;
+            font-size: 1.5em;
+        }
+
+        .vehicle-info p {
+            color: #666;
+            font-size: 0.95em;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        .specs {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 15px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .spec {
+            text-align: center;
+            font-size: 0.9em;
+        }
+
+        .spec-label {
+            color: #999;
+            display: block;
+            margin-bottom: 5px;
+            font-size: 0.85em;
+        }
+
+        .spec-value {
+            color: #1a1a1a;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+
+        .btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #000 0%, #333 100%);
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background 0.3s ease;
+            width: 100%;
+            text-align: center;
+        }
+
+        .btn:hover {
+            background: linear-gradient(135deg, #333 0%, #555 100%);
+        }
+
+        .btn:active {
+            transform: scale(0.98);
+        }
+
+        footer {
+            background: #1a1a1a;
+            color: white;
+            text-align: center;
+            
+            position: relative;
+            bottom: -50px;
+            width: 100%;
+            
+            font-family: "felipa";
+            
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2em;
+            }
+
+            .vehicles-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    
+    
+    
+    
+     header{
+        background-color: rgb(41, 41, 94);
+        width: 100%;
+        height: 150px;
+    }
+    
+        
+    .HTL{
+       
+       background-color: #545353; 
+     color: white;
+    padding: 12px 24px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 50px; 
+    transition: transform 0.3s ease, background-color 0.3s ease;
+    display: inline-block;
+     box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+     position: absolute; 
+     top: 60px;
+     left: 475px;
+     font-family: "montserrat";
+
+    }
+    .HTLB{
+        background-color: #545353; 
+     color: white;
+    padding: 12px 24px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 50px; 
+    transition: transform 0.3s ease, background-color 0.3s ease;
+    display: inline-block;
+     box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+     position: absolute; 
+     top: 60px;
+     left: 300px;
+     font-family: "montserrat";
+    }
+    
+    .BAV{
+        background-color: #545353; 
+     color: white;
+    padding: 12px 24px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 50px; 
+    transition: transform 0.3s ease, background-color 0.3s ease;
+    display: inline-block;
+     box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+     position: absolute; 
+     top: 60px;
+     left:180px;
+     font-family: "montserrat";
+    }
+    .MainLogo{
+        width: 150px;
+        height: 150px;
+        position: relative;
+        left: -690px;
+        top: -40px;
+        display: inline-block;
+    }
+    .BAV:hover{
+    background-color: #848e85; 
+  transform: translateY(-3px);
+    
+    }
+
+    .HTL:hover{
+    background-color: #848e85; 
+  transform: translateY(-3px);
+    }
+
+    .HTLB:hover{
+    background-color: #848e85; 
+  transform: translateY(-3px);
+    
+    
+    }
+    .BCK{
+        background-color: #ff0000; 
+     color: white;
+    padding: 12px 24px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 50px; 
+    transition: transform 0.3s ease, background-color 0.3s ease;
+    display: inline-block;
+     box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+     position: absolute; 
+     top: 160px;
+     display: flex;
+     justify-content: center;
+     left:700px;
+     font-family: "montserrat";
+    }
+    .BCK:hover{
+        background-color: #d25c5c; 
+  transform: translateY(-3px);
+    }
+
+    @media (max-width: 1024px) {
+        .HTL, .HTLB, .BAV, .BCK {
+            position: static;
+            display: inline-block;
+            margin: 5px;
+            left: auto;
+            top: auto;
+        }
+
+        .MainLogo {
+            left: -400px;
+            top: 50px;
+        }
+
+        header {
+            height: auto;
+            padding: 20px;
+        }
+        .search-container {
+           left: 405px;
+           width: 200px;
+           top: 35px;
+           
+        }
+        .welcome{
+            position: static;
+            margin-top: 20px;
+            font-size: 14px;
+        }
+        
+
+        .search-bar {
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .input-group {
+            width: 100%;
+            border-right: none;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 15px;
+        }
+
+        .input-group:last-of-type {
+            border-bottom: none;
+        }
+
+        .search-btn {
+            width: 100%;
+            right: 0;
+        }
+    }
+
+    @media (max-width: 768px) {
+        header {
+            height: auto;
+            padding: 15px 10px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 1.5em;
+        }
+
+        .logo {
+            margin-bottom: 15px;
+        }
+
+        .MainLogo {
+            width: 100px;
+            height: 100px;
+            left: 0;
+            top: 0;
+        }
+
+        .vehicles-grid {
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+
+        .vehicle-card {
+            border-radius: 8px;
+        }
+
+        .vehicle-image {
+            height: 200px;
+        }
+
+        .vehicle-info {
+            padding: 15px;
+        }
+
+        .vehicle-info h3 {
+            font-size: 1.2em;
+        }
+
+        .vehicle-info p {
+            font-size: 0.9em;
+        }
+
+        .specs {
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .spec {
+            padding: 8px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .spec:last-child {
+            border-bottom: none;
+        }
+
+        .HTL, .HTLB, .BAV, .BCK {
+            position: static;
+            display: block;
+            width: 100%;
+            margin: 5px 0;
+            padding: 10px 15px;
+            text-align: center;
+        }
+
+        .buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .search-container {
+            position: static;
+            width: 100%;
+            margin-top: 15px;
+        }
+
+        .search-bar {
+            flex-direction: column;
+            gap: 10px;
+            padding: 15px;
+        }
+
+        .input-group {
+            width: 100%;
+            padding: 0;
+            border-right: none;
+        }
+
+        .search-btn {
+            width: 100%;
+            right: 0;
+            position: static;
+        }
+
+        .container {
+            padding: 20px 10px;
+        }
+
+        footer {
+            padding: 15px 10px;
+            font-size: 0.9em;
+        }
+    }
+
+    @media (max-width: 480px) {
+        header {
+            padding: 10px 5px;
+        }
+
+        header h1 {
+            font-size: 1.2em;
+        }
+
+        .MainLogo {
+            width: 80px;
+            height: 80px;
+        }
+
+        .vehicle-card {
+            border-radius: 6px;
+        }
+
+        .vehicle-image {
+            height: 150px;
+        }
+
+        .vehicle-info h3 {
+            font-size: 1em;
+        }
+
+        .vehicle-info p {
+            font-size: 0.85em;
+            line-height: 1.5;
+        }
+
+        .spec-label {
+            font-size: 0.75em;
+        }
+
+        .spec-value {
+            font-size: 0.95em;
+        }
+
+        .HTL, .HTLB, .BAV, .BCK {
+            padding: 8px 12px;
+            font-size: 0.85em;
+        }
+
+        .search-container {
+            width: 100%;
+        }
+
+        .search-bar {
+            padding: 10px;
+        }
+
+        .input-group label {
+            font-size: 10px;
+        }
+
+        .input-group input {
+            font-size: 14px;
+        }
+
+        .search-btn {
+            padding: 10px 15px;
+            font-size: 0.9em;
+        }
+
+        .container {
+            padding: 10px 5px;
+        }
+
+        .vehicles-grid {
+            gap: 15px;
+        }
+    }
+    
+</style>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</html>
+</body>
+</html>
